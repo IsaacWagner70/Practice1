@@ -4,3 +4,6 @@
 # that many times. The steps are in README.md.
 #
 # Write your code below this comment.
+number=int(input("input number here:"))
+phrase=input("input phrase here:")
+print(phrase * number)
